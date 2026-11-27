@@ -48,3 +48,82 @@ Context · Session · Execution state
 
 Observability & Evaluation
 Tracing · Metrics · Evaluation · Logging
+
+## Repo Structure 
+AgentForge/
+│
+├── agentforge/
+│   │
+│   ├── core/
+│   │   ├── agent.py
+│   │   ├── orchestrator.py
+│   │   ├── execution.py
+│   │   ├── result.py
+│   │   ├── exceptions.py
+│   │   └── contracts.py
+│   │
+│   ├── agents/
+│   │   ├── base.py
+│   │   ├── registry.py
+│   │   └── configuration.py
+│   │
+│   ├── llm/
+│   │   ├── base.py
+│   │   ├── registry.py
+│   │   └── providers/
+│   │       ├── openai.py
+│   │       └── local.py
+│   │
+│   ├── tools/
+│   │   ├── base.py
+│   │   ├── registry.py
+│   │   ├── executor.py
+│   │   └── builtins/
+│   │
+│   ├── state/
+│   │   ├── base.py
+│   │   ├── manager.py
+│   │   └── storage/
+│   │
+│   ├── orchestration/
+│   │   ├── workflow.py
+│   │   ├── routing.py
+│   │   └── policies.py
+│   │
+│   ├── observability/
+│   │   ├── tracing.py
+│   │   ├── metrics.py
+│   │   └── logging.py
+│   │
+│   ├── evaluation/
+│   │   ├── evaluator.py
+│   │   ├── datasets.py
+│   │   └── scorers.py
+│   │
+│   └── api/
+│       ├── routes/
+│       ├── schemas/
+│       └── app.py
+│
+├── examples/
+│   ├── research_agent/
+│   └── analysis_agent/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── evaluation/
+│
+├── configs/
+├── docs/
+│   ├── architecture/
+│   └── decisions/
+│
+├── .github/
+│   └── workflows/
+│
+├── Dockerfile
+├── docker-compose.yml
+├── pyproject.toml
+├── README.md
+└── .gitignore
