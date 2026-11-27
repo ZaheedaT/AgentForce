@@ -50,6 +50,7 @@ Observability & Evaluation
 Tracing · Metrics · Evaluation · Logging
 
 ## Repo Structure 
+```
 AgentForge/
 │
 ├── agentforge/
@@ -127,3 +128,4 @@ AgentForge/
 ├── pyproject.toml
 ├── README.md
 └── .gitignore
+```
